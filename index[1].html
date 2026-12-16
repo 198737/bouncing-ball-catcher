@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bouncing Ball Catcher</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">A little arcade game</p>
+        <h1>Bouncing Ball Catcher</h1>
+      </div>
+      <div class="actions">
+        <button id="startBtn">Start game</button>
+        <button id="resetBtn" class="secondary">Reset</button>
+      </div>
+    </header>
+
+    <section class="scene" aria-label="Bouncing ball game area">
+      <div class="sun"></div>
+      <div class="palm palm-one"><i></i></div>
+      <div class="palm palm-two"><i></i></div>
+      <div class="water"></div>
+      <div class="scoreboard" aria-live="polite">
+        <strong>Total Balls Caught: <span id="total">0</span></strong>
+        <span>🟠 Orange: <b id="orange">0</b></span>
+        <span>🔵 Cyan: <b id="cyan">0</b></span>
+        <span>🟢 Lime: <b id="lime">0</b></span>
+        <span>🌸 Pink: <b id="pink">0</b></span>
+        <span>🟦 Teal: <b id="teal">0</b></span>
+      </div>
+      <canvas id="gameCanvas"></canvas>
+      <div class="catcher" id="catcher"><span></span></div>
+      <div class="hint" id="hint">Move your mouse or finger to catch the falling balls</div>
+    </section>
+    <footer>
+      <span>Catch as many as you can!</span>
+      <span id="status">Ready when you are</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
